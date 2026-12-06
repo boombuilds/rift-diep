@@ -5,17 +5,18 @@
 [![Greasy Fork](https://img.shields.io/badge/Greasy%20Fork-Rift%20Lite-800000?style=for-the-badge)](https://greasyfork.org/en/scripts/609192-rift-lite-diep-io-mod-auto-builder-16-meta-builds-2026)
 [![Discord](https://img.shields.io/badge/Join-Rift%20Discord-5865F2?style=for-the-badge)](https://discord.gg/7EsukVCPwm)
 
-**Rift** (formerly OV) is a **free, 100% safe, fair-play Diep.io mod and Tampermonkey userscript for 2026**—built for **in-game party chat & squad chat**, verified teammate highlights, minimap markers, SOS alerts, a lobby browser, dark themes, tank materials, streamer mode, and a 16-build auto-builder. It runs on Chrome, Microsoft Edge, Brave, Opera, and Firefox and is **always kept up to date** for every Diep.io client update.
+**Rift** (formerly **OV**) is a **well-established, free, 100% safe, fair-play Diep.io mod and Tampermonkey userscript for 2026**—actively maintained across **20+ public releases** (from `v1.1.x` through `v2.4.2`). It brings **in-game party chat & squad chat**, opt-in verified teammate highlights, minimap markers, SOS alerts, a lobby browser, dark themes, tank materials, streamer mode, and a 16-build auto-builder to Chrome, Edge, Brave, Opera, and Firefox.
 
-👉 **Official Website & Full Rift Install:** [https://riftfordiep.web.app/](https://riftfordiep.web.app/)
+👉 **Official Website & Full Rift Install:** [https://riftfordiep.web.app/](https://riftfordiep.web.app/) · **[Safety, Privacy & Fair-Play](https://riftfordiep.web.app/safety)**
 
 ---
 
-## Fair-Play, 100% Safe & Always Up to Date
+## Well-Established, 100% Safe & Strictly Fair-Play
 
-- **Strictly Obeys Diep.io Fair-Play Rules:** Rift has **zero aimbots, zero auto-dodging, zero multiboxing, zero bots, and zero server exploits**. Nothing in Rift gives an unfair combat advantage or causes problems for other players—it focuses purely on in-game party communication, HUD clarity, visual themes, and build convenience.
-- **Why Rift Is Safe:** Runs purely inside your browser via Tampermonkey (**never an `.exe` download**), matches only `https://diep.io/*` and `https://mobile.diep.io/*`, keeps squad keys stored locally on your device (never included in backups), and can be switched off or removed in one click.
-- **Always Up to Date:** Actively maintained for every Diep.io client and rendering update—with automatic Tampermonkey updates plus 10-minute background version checks inside the game menu.
+- **Well-Established Track Record (OV → Rift `v2.4.2`):** Not a brand-new or untested script—Rift is the continuation of the long-running **OV Diep.io mod**, actively maintained across **20+ public releases** with a public [changelog](https://riftfordiep.web.app/changelog), an active [Discord community](https://discord.gg/7EsukVCPwm), and a one-click [Rift Classic 2.1.0](https://riftfordiep.web.app/#classic) rollback option.
+- **Browser-Sandbox Security (`@grant none`):** Runs purely inside your browser page sandbox via Tampermonkey (**never an `.exe` download**) with `@grant none`—meaning it cannot access other browser tabs, saved passwords, cookies on other sites, or local files. Matches only `https://diep.io/*` and `https://mobile.diep.io/*`, keeps squad keys local-only (excluded from backups), and removes in one click.
+- **Strictly Fair-Play (Zero Enemy ESP, Zero Aimbots, Zero Exploits):** Zero aimbots, zero auto-dodging, zero multiboxing, zero bots, zero enemy ESP, and zero hidden-server data reading. Squad highlights, minimap markers, and `X` SOS work strictly through teammates voluntarily sharing their own status inside an opt-in squad room—causing zero disruption or unfair combat advantage against other players.
+- **Always Up to Date:** Maintained for every Diep.io client and rendering update—with automatic Tampermonkey updates plus 10-minute background version checks inside the game menu.
 
 ---
 
@@ -59,7 +60,7 @@
 
 ## Free Diep.io Guides (2026)
 
-- [All Rift Features](https://riftfordiep.web.app/features)
+- [All Rift Features](https://riftfordiep.web.app/features) · [Safety, Privacy & Fair-Play](https://riftfordiep.web.app/safety)
 - [Best Diep.io Mod & Script 2026 Comparison](https://riftfordiep.web.app/best-diep-io-mod)
 - [How to Install Diep.io Scripts with Tampermonkey (2026)](https://riftfordiep.web.app/guides/how-to-install-diep-io-scripts)
 - [Best Diep.io Builds 2026 (All 16 Meta Tanks)](https://riftfordiep.web.app/guides/best-diep-io-builds)
